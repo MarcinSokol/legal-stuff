@@ -7,7 +7,7 @@
   <style>
     body { max-width: 820px; margin: auto; padding: 24px 20px 56px; font: 17px/1.6 system-ui, sans-serif; color: #202124; }
     nav { display: flex; justify-content: flex-end; gap: .75rem; flex-wrap: wrap; }
-    nav a[aria-current] { color: inherit; font-weight: bold; }
+    nav a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 6px; } nav img { display: block; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px #999; } nav a[aria-current] { background: #e8f0fe; box-shadow: inset 0 0 0 2px #1a73e8; }
     h1, h2 { line-height: 1.25; }
     article { scroll-margin-top: 1rem; }
     article + article { border-top: 1px solid #ccc; margin-top: 2rem; }
@@ -15,10 +15,10 @@
 </head>
 <body>
   <nav aria-label="Język / Language">
-    <a href="#pl" lang="pl" hreflang="pl">Polski</a>
-    <a href="#en" lang="en" hreflang="en">English</a>
-    <a href="#es" lang="es" hreflang="es">Español</a>
-    <a href="#de" lang="de" hreflang="de">Deutsch</a>
+    <a href="#pl" lang="pl" hreflang="pl" aria-label="Polski" title="Polski"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyAQMAAADx486/AAAABlBMVEXcFDz////vuDXSAAAAE0lEQVQoz2P4DwcMo0wIcxSgAwBb0PkHxoHwIwAAAABJRU5ErkJggg==" alt="" width="32" height="22"></a>
+    <a href="#en" lang="en" hreflang="en" aria-label="English" title="English"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAM1BMVEX///+6w9fzytGrtc3WTWM3UInxxMvIEC4BIWnAyNqqtc22wNT0ztTs7vT109n88fPO1OI8OV3ZAAABE0lEQVRIx+3XtxaDMAwF0AfBlFD//2tDDbasYnIYMvAGBpd7WJAEihJbWlezeQHVHuDNn3EZumI5MWvrQyNt0Oe2wyppgSEHlIVB6qBrkYdCRhcoqYEcV7smWnRpoItepnE1lg2VlECWq1dQJ3lQ4A5QIzlQ5E5QJmNQ4XxQIimociHIkyFocBTkyN4He4ObwYZm6jEO5Zxh3C95IMKdfoquIyUeeE8ugdXNecAH/AX8/y+FKw5b9hLBgN/iwRWHuHzB79c5LV9kNy5fKtdxBVYnYXBsC9BIGJzQpGQSBie2UYmEwSmNnidhcOoowpEwOGNYiklE3MVxjpCtxSUMnIQ0uKSR2CctLnFoP0mLS/6tOMgPj+pDAxFVOjwAAAAASUVORK5CYII=" alt="" width="32" height="22"></a>
+    <a href="#es" lang="es" hreflang="es" aria-label="Espa&#241;ol" title="Espa&#241;ol"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAA3lBMVEX6vQCtFRnnkwabMRKZPA30tQH4uwGXKhDuswC+OxmrqKnjqQOuAyOcSQZ6bh+2TQ6bXAjFlwrvrQTSpyHnnQWzpXigIBCqoY5EZHlqbkeKVBK6ZCKHLxKoggWrWl/Sr0qUFBe8jKamiSDTnhKfUzLjsh/OWwo8MHOrcA6sKxiRdAmyXUfSZauEf1KvjHjccwvLhg+1rZixCiCjFB9BWGODIA7Zggeynaf5vwtvf2zJfwarbly2GxyyiwSuREt5G02qMkCjgCmvl4dxRwB7XgClO0cQP5Wpdl68fpO9fp8nzyHlAAABfklEQVRYw+3Wx26DQBAG4MVb6RhMM8Vg494r7o5byvu/UC5RTrktUpSI/7aXTzPSzGqAUHBACZZgCf4PsFJwwF9OtVBtyyxNbm+L4nDLauFIlq2WXFC300BfXBUxmFZJIWBPWTiC03ccRS+maxktIUWUOmjPj5m6iIFsDAbGQDNmANT2JifY6+HKxkAhzXpXyyKzqMUHsijCupKslaEkTdwbO0W8A2nbRFfu92T4no5SlzXsNp9H5jbRk8djPcxHo9xlDYkT3JxfxL6iackwl0apKwh9EXMtyTF+24jrgZZ0L+lH6naCuN/hqlC8HTr6Mgy7q1Us5W5NlPgqBDhWpnVKw+7q1TFUVFs8+caGiOcJqUMIl90LRQiyRnyscYmduU3qEEIEVUNTEWtIAeYemy9QrSNkco+N3Gwyg0KIMlWAKsKnJuemjH2/aYYUoskTITizfM3nA33PGwM5yMa73SGrgKrnedyfLAEAYGYy/P36zRR+OZTnXAmWYAn+lE9C+ywNWkwjFAAAAABJRU5ErkJggg==" alt="" width="32" height="22"></a>
+    <a href="#de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwAgMAAAD7ixVkAAAACVBMVEUAAADdAAD/zgDGIigcAAAAG0lEQVQoz2NgGAVUBaFYwKgg+YKrsIBRQbIFAbpUPtBQ8ZOVAAAAAElFTkSuQmCC" alt="" width="32" height="22"></a>
   </nav>
   <main>
 <article lang="pl" id="pl">
